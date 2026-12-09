@@ -1,0 +1,88 @@
+:root {
+--color-bg: #0D121C; /*Fondo general*/
+--color-surface: #1C2333; /*Tarjetas de testimonios*/
+--color-footer: #1E293B; /*Pie de página*/
+--color-accent: #D6F98A; /*Botones, íconos, etiquetas, título destacado*/
+--color-text: #FFFFFF; /*Títulos y texto principal*/
+--color-muted: #8A93A6; /*Párrafos secundarios*/
+--color-on-accent: #0D121C; /*Texto sobre fondo lima*/
+--color-error: #FF6B6B; /*Campo de correo inválido*/
+}
+
+* {
+    font-family: 'Inter';
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+h1 {
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.texto-acento {
+    color: var(--color-accent); 
+}
+
+#hero p {
+    color: var(--color-muted);
+}
+
+h2 {
+    font-weight: 800; 
+}
+
+.enviar {
+    border-radius: 999px;                 
+    padding: 10px 20px;                 
+    border: 1px solid var(--color-muted); 
+    background-color: transparent;       
+    color: var(--color-text);            
+    margin-top: 20px;                    
+}
+
+.boton {
+    border-radius: 999px;                  
+    padding: 10px 24px;                  
+    border: none;                         
+    background-color: var(--color-accent); 
+    color: var(--color-on-accent);         
+    font-weight: 600;                     
+    margin-top: 20px;                      
+}
+
+#hero {
+    position: relative; 
+    overflow: hidden;    
+    text-align: center; 
+    padding-top: 5%;     
+    padding-bottom: 7%;
+    background: repeating-linear-gradient(45deg, transparent 0 20px, rgb(255 255 255 / 0.04) 20px 21px); /* Líneas diagonales */
+}
+
+
+.circulo-degradado {
+    position: absolute;         
+    top: -200px;                
+    left: 20%;                   
+    transform: translateX(-50%); 
+    width: 600px;               
+    height: 600px;              
+    background: radial-gradient(circle, var(--color-accent), transparent 70%); /* Degradado circular */
+    opacity: 0.25;              
+    z-index: -1;                 
+}
+
+.etiqueta {
+    display: inline-block;                  
+    background-color: var(--color-surface); 
+    color: var(--color-accent);            
+    font-size: 12px;                      
+    font-weight: 700;                       
+    padding: 4px 12px;                     
+    border-radius: 999px;                    
+    margin-bottom: 16px;                   
+}
