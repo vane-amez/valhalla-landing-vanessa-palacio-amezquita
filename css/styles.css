@@ -1,3 +1,5 @@
+/* Sección general, navbar y hero */
+
 :root {
 --color-bg: #0D121C; /*Fondo general*/
 --color-surface: #1C2333; /*Tarjetas de testimonios*/
@@ -31,7 +33,7 @@ h1 {
     color: var(--color-muted);
 }
 
-h2 {
+h2, h3 {
     font-weight: 800; 
 }
 
@@ -51,7 +53,9 @@ h2 {
     background-color: var(--color-accent); 
     color: var(--color-on-accent);         
     font-weight: 600;                     
-    margin-top: 20px;                      
+    margin-top: 20px;
+    text-decoration: none;                 
+    display: inline-block;
 }
 
 #hero {
@@ -85,4 +89,160 @@ h2 {
     padding: 4px 12px;                     
     border-radius: 999px;                    
     margin-bottom: 16px;                   
+}
+
+/* Sección nosotros */
+
+#nosotros {
+    padding-top: 5%;  
+    padding-bottom: 7%; 
+}
+
+#nosotros p {
+    color: var(--color-muted);
+}
+
+.imagen-redonda {
+    border-radius: 24px;
+}
+
+/*Sección Cómo funciona*/
+
+#funciona {  
+    padding-bottom: 7%; 
+}
+
+#funciona p {
+    color: var(--color-muted);
+}
+
+.tarjeta {
+    display: flex;                         
+    align-items: center;                   
+    gap: 16px;                              
+    background-color: var(--color-surface); 
+    border-radius: 24px;                    
+    padding: 20px;                         
+    margin-bottom: 16px;                    
+}
+
+.tarjeta h3 {
+    font-size: 16px;    
+}
+
+.tarjeta p {
+    font-size: 14px;           
+    color: var(--color-muted); 
+}
+
+.icono {
+    flex-shrink: 0;                       
+    width: 40px;                           
+    height: 40px;                          
+    border-radius: 50%;                   
+    background-color: var(--color-accent); 
+    color: var(--color-on-accent);         
+    display: flex;                         
+    align-items: center;                   
+    justify-content: center; 
+}
+
+/* Sección frecuentes */
+
+#frecuentes {
+    padding-bottom: 7%; 
+}
+
+#frecuentes p {
+    color: var(--color-muted); 
+}
+
+.accordion {
+    --bs-accordion-bg: transparent;    /* Sin fondo el acordeon*/
+}
+
+.accordion-button {
+    color: var(--color-text);
+}
+
+.accordion-button::after {
+    content: "+";              
+    background-image: none;     
+    color: var(--color-accent); 
+}
+
+.accordion-button:not(.collapsed)::after {
+    content: "−";    /* Signo de cerrar */
+    transform: none; /* Evita que gire */
+}
+
+/* Sección testimonios */
+
+#testimonios {
+    padding-bottom: 7%; 
+}
+
+.carrusel {
+    display: flex;                 /* Tarjetas en fila */
+    gap: 16px;                     /* Separación */
+}
+
+.opinion {
+    background-color: var(--color-surface); 
+    border-radius: 20px;                    
+    padding: 24px;                          /* Espacio interno */
+}
+
+.opinion.destacada {
+    background-color: var(--color-accent); 
+}
+
+.opinion h3 {
+    font-size: 16px;  
+}
+
+.opinion small {
+    color: var(--color-muted); 
+}
+
+.opinion p {
+    color: var(--color-muted); /* Opinión en gris */
+    font-size: 14px;           /* Tamaño de letra */
+    margin: 14px 0 0;          /* Solo espacio arriba */
+}
+
+.opinion.destacada small,
+.opinion.destacada p, 
+.opinion.destacada h3 {
+    color: var(--color-on-accent); /* Texto oscuro */
+}
+
+.indicadores {
+    display: flex;           /* Puntos en fila */
+    justify-content: center; /* Los centra */
+    gap: 10px;               /* Separación */
+    margin-top: 24px;        /* Espacio arriba */
+}
+
+.indicadores a {
+    width: 12px;                           /* Ancho */
+    height: 12px;                          /* Alto */
+    border-radius: 50%;                    /* Forma circular */
+    background-color: var(--color-accent); /* Color ámbar */
+    opacity: 0.5;                          /* Semitransparente */
+}
+
+@media (min-width: 992px) {
+    .carrusel .opinion {
+        flex: 0 0 calc((100% - 32px) / 3); /* Tres tarjetas en computador */
+    }
+}
+
+#footer {
+    background-color: var(--color-footer); 
+    color: var(--color-muted);             
+}
+
+#footer .nav-link {
+    color: var(--color-muted); 
 }
